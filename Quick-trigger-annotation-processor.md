@@ -1,4 +1,4 @@
-The fastest known way to re-run the annotation processor is via gradle `classes` task.
+Of course `clean build` will do the trick. But a faster way to re-run the annotation processor is via gradle `classes` task.
 
 Like this:
 
