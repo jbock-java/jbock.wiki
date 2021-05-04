@@ -1,5 +1,5 @@
 Call the `withMessages(Map<String, String>)` method on the generated parser,
-with a map created as follows:
+with a map created from the bundle:
 
 ````java
 Map<String, String> toMap(ResourceBundle bundle) {
