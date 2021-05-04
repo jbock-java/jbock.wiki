@@ -4,9 +4,9 @@ If you can use a library like [jline](https://github.com/jline/jline3) to determ
 
 ````java
 public static void main(String[] args) {
-  int width = TerminalBuilder.terminal().getWidth();
-  DeleteCommand command = new DeleteCommand_Parser()
-      .withTerminalWidth(width)
-      .parseOrExit(args);
+    int width = TerminalBuilder.terminal().getWidth();
+    DeleteCommand command = new DeleteCommand_Parser()
+        .withTerminalWidth(width)
+        .parseOrExit(args);
 }
 ````
