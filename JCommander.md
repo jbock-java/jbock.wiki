@@ -7,7 +7,7 @@ The following example from [jcommander](https://jcommander.org/)
 private List<String> hosts = new ArrayList<>();
 ````
 
-would be written as follows with jbock:
+would be written like this:
 
 ````java
 /**
