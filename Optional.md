@@ -1,4 +1,4 @@
-For an optional option or parameter use a method that returns one of the "optional types":
+For an optional option or parameter, use a method that returns one of the "optional types":
 
 * `java.util.Optional`
 * `java.util.OptionalInt`
