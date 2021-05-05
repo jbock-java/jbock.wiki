@@ -3,7 +3,8 @@ The parser that's created by a `@SuperCommand` will stop parsing after the last 
 and return the remaining tokens as a `String[]` array. This array can then be passed to a standard 
 `@Command` or even another `@SuperCommand`.
 
-See [this project](https://github.com/h908714124/aws-glacier-multipart-upload) for example:
+See [this project](https://github.com/h908714124/aws-glacier-multipart-upload) for example.
+Something like this will work:
 
 ````java
 OperationCommand_Parser.OperationCommandWithRest result = new OperationCommand_Parser().parseOrExit(args);
