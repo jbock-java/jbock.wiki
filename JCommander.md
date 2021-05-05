@@ -17,4 +17,18 @@ would be written like this:
 abstract List<String> hosts();
 ````
 
-jbock will use the method's javadoc as description.
+By default, jbock will use the method's javadoc as description.
+It is also possible to specify the description explicitly, by using a bundle key:
+
+````java
+@Option(names = "--host", bundleKey = "host")
+abstract List<String> hosts();
+````
+
+and then passing a map of messages to the generated parser as follows:
+
+````java
+new DeleteCommand_Parser()
+  .withMessages(Collections.singletonMap("host", "The host"))
+  .parseOrExit(args);
+````
