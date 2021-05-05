@@ -1,1 +1,1 @@
-Command classes can inherit annotated methods from abstract parent classes.
+Command and SuperCommand classes can inherit annotated methods from abstract parent classes.
