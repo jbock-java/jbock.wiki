@@ -1,1 +1,1 @@
-Option clustering for unix-type flags is supported.
+Option clustering for unix-type flags is supported. See [bsd options](https://github.com/h908714124/jbock/wiki/bsd-options).
