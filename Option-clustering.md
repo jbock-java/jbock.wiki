@@ -1,0 +1,1 @@
+Option clustering for unix-type flags is supported.
