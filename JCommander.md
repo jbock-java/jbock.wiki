@@ -16,3 +16,5 @@ would be written like this:
 @Option(names = "--host")
 abstract List<String> hosts();
 ````
+
+jbock will use the method's javadoc as description.
