@@ -3,16 +3,16 @@ Command and SuperCommand classes can inherit annotated methods from abstract anc
 Like this:
 
 ````java
-abstract class AbstractCommand {
+abstract class VerboseCommand {
 
-    @Parameter(index = 0)
-    abstract Path path();
+    @Option(names = {"-v", "--verbosity"})
+    abstract OptionalInt verbosity();
 }
 
 @Command
-abstract class DeleteCommand extends AbstractCommand {
+abstract class DeleteCommand extends VerboseCommand {
 
-  @Option(names = {"-v", "--verbosity"})
-  abstract OptionalInt verbosity();
+    @Parameter(index = 0)
+    abstract Path path();
 }
 ````
