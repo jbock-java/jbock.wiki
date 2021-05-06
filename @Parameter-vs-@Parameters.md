@@ -1,3 +1,6 @@
 A method annotated with `@Parameter(index = ?)` may not return `java.util.List`.
 
-Use `@Parameters` for a repeatable positional parameter. This annotation does not take the attribute `index`.
+Use `@Parameters` for a repeatable positional parameter.
+
+* `@Parameters` does not take the attribute `index`.
+* There cannot be more than one `@Parameters` annotation per command class.
