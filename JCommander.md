@@ -15,7 +15,7 @@ abstract List<String> hosts();
 ````
 
 If the `description` attribute is missing, jbock will use the method's javadoc as description.
-It is also possible to specify the description explicitly, by using a bundle key:
+It is also possible to specify the description by using a bundle key:
 
 ````java
 @Option(names = "--host", bundleKey = "host")
@@ -29,3 +29,5 @@ new DeleteCommand_Parser()
   .withMessages(Collections.singletonMap("host", "The host"))
   .parseOrExit(args);
 ````
+
+If both are defined, `bundleKey` takes precedence over `description`.
