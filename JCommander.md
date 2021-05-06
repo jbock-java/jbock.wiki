@@ -30,4 +30,4 @@ new DeleteCommand_Parser()
   .parseOrExit(args);
 ````
 
-If both are defined, `bundleKey` takes precedence over `description`.
+If both are defined, and the bundle contains the given key, `bundleKey` takes precedence over `description`.
