@@ -1,5 +1,5 @@
 The `@SuperCommand` annotation can be used to create a command/subcommand structure.
-The parser that's created by a `@SuperCommand` will stop parsing after the last `@Param` was read,
+The parser that's created by a `@SuperCommand` will stop parsing after the last `@Parameter` was read,
 and return the remaining tokens as a `String[]` array. This array can then be passed to a standard 
 `@Command` or even another `@SuperCommand`.
 
