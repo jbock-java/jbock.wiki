@@ -10,14 +10,11 @@ private List<String> hosts = new ArrayList<>();
 would be written like this:
 
 ````java
-/**
- * The host
- */
-@Option(names = "--host")
+@Option(names = "--host", description = "The host")
 abstract List<String> hosts();
 ````
 
-By default, jbock will use the method's javadoc as description.
+If the `description` attribute is missing, jbock will use the method's javadoc as description.
 It is also possible to specify the description explicitly, by using a bundle key:
 
 ````java
