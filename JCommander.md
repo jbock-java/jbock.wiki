@@ -1,4 +1,6 @@
-### Notes for jcommander users
+# Notes for jcommander users
+
+### jbock doesn't default to optional
 
 The following example from [jcommander](https://jcommander.org/)
 
@@ -14,6 +16,25 @@ would be written like this:
 abstract List<String> hosts();
 ````
 
+which is easy, but care must be taken with optional field as in
+
+````java
+@Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
+private Integer verbose = 1;
+````
+
+jbock doesn't have default values. Not even a `null` default!
+So, if you keep using the type `Integer`, that means that for jbock this field is now required.
+
+If you want an optional field, like in the jcommander example, you have to change the type to `OptionalInt` or maybe `Optional<Integer>`:
+
+````java
+@Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
+abstract OptionalInt verbose();
+````
+
+### Description
+ 
 If the `description` attribute is missing, jbock will use the method's javadoc as description.
 It is also possible to specify the description by using a bundle key:
 
