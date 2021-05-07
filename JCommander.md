@@ -1,6 +1,6 @@
 # Notes for jcommander users
 
-### jbock doesn't default to optional
+### Type change for optional fields!
 
 The following example from [jcommander](https://jcommander.org/)
 
