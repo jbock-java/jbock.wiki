@@ -2,7 +2,7 @@
 
 ### Type change for optional fields!
 
-The following example from [jcommander](https://jcommander.org/)
+This list-valued parameter from the [jcommander](https://jcommander.org/) documentation
 
 ````java
 @Parameter(names = "--host", description = "The host")
