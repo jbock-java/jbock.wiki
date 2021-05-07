@@ -23,7 +23,7 @@ which is easy, but care must be taken with optional fields:
 private Integer verbose = 1;
 ````
 
-jbock doesn't have default values. Not even a `null` default!
+jbock does not have a concept of default values. Not even a `null` default!
 So, if you keep using the type `Integer`, for jbock it would mean that this is a required field!
 
 If you want an optional field, like in the jcommander example, the type must change!
