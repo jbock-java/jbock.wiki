@@ -24,9 +24,9 @@ private Integer verbose = 1;
 ````
 
 jbock doesn't have default values. Not even a `null` default!
-So, if you keep using the type `Integer`, that means that for jbock this field is now required.
+So, if you keep using the type `Integer`, for jbock it would mean that this is a required field!
 
-If you want an optional field, like in the jcommander example, you have to change the type to `OptionalInt` or maybe `Optional<Integer>`:
+If you want an optional field, like in the jcommander example, it is very important that you have to **change the type** to `OptionalInt` or maybe `Optional<Integer>`:
 
 ````java
 @Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
