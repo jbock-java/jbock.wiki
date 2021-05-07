@@ -1,4 +1,4 @@
-# Notes for jcommander users
+# Notes for JCommander users
 
 ### Type change for optional fields
 
