@@ -16,7 +16,7 @@ would be written like this:
 abstract List<String> hosts();
 ````
 
-which is easy, but care must be taken with optional field as in
+which is easy, but care must be taken with optional fields:
 
 ````java
 @Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
@@ -26,7 +26,8 @@ private Integer verbose = 1;
 jbock doesn't have default values. Not even a `null` default!
 So, if you keep using the type `Integer`, for jbock it would mean that this is a required field!
 
-If you want an optional field, like in the jcommander example, it is very important that you have to **change the type** to `OptionalInt` or maybe `Optional<Integer>`:
+If you want an optional field, like in the jcommander example, the type must change!
+`OptionalInt` or `Optional<Integer>` will work.
 
 ````java
 @Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
