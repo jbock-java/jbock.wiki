@@ -1,6 +1,6 @@
 # Notes for jcommander users
 
-### Type change for optional fields!
+### Type change for optional fields
 
 This list-valued parameter from the [jcommander](https://jcommander.org/) documentation
 
