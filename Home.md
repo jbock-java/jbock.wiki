@@ -1,6 +1,6 @@
 ### Welcome to the jbock wiki, stranger.
 
-Feel free to make useful edits here.
+Feel free to make helpful edits here.
 
 ### Issues:
 
