@@ -1,4 +1,4 @@
-### Welcome to the jbock wiki, stranger.
+### Welcome to the jbock wiki
 
 Feel free to make helpful edits here.
 
