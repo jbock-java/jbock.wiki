@@ -1,4 +1,6 @@
-## Hello
+### Welcome to the jbock wiki, stranger.
+
+Feel free to make some edits here that are not vandalism, thanks.
 
 Issues:
 
