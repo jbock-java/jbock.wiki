@@ -1,4 +1,4 @@
-Welcome to the jbock wiki. This wiki needs your help!
+## Hello
 
 Issues:
 
