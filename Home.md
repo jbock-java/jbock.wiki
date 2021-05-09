@@ -2,4 +2,4 @@
 
 Issues:
 
-* Improve the usage example in the Subcommands page  
+* Improve the usage example in [Subcommands](https://github.com/h908714124/jbock/wiki/Subcommands)  
