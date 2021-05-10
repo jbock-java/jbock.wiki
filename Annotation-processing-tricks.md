@@ -1,6 +1,6 @@
 A fast way to re-run the annotation processor is via gradle `classes` task.
 
-Like this:
+Like this (or from IDE):
 
 ````sh
 ./gradlew classes
