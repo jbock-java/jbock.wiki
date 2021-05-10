@@ -7,7 +7,7 @@ So this command line will always be invalid (except if you read `xzf` as a posit
 tar xzf file.tgz
 ````
 
-But this is possible, if you define options `-x`, `-z` and `-f`:
+But this is easy, if the options `-x`, `-z` and `-f` are defined:
 
 ````sh
 tar -xzf file.tgz
