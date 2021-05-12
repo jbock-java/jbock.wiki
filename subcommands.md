@@ -2,20 +2,41 @@ The `@SuperCommand` annotation can be used to create a command/subcommand struct
 The parser that's created by a `@SuperCommand` will stop parsing after the last `@Parameter` was read,
 and return the remaining tokens as a `String[]` array. This array can then be passed to a `@Command` or even another `@SuperCommand`.
 
-See [this project](https://github.com/h908714124/aws-glacier-multipart-upload), where
-something like this happens:
+Let's try a git-like interface with this.
 
 ````java
-OperationCommand_Parser.OperationCommandWithRest result = new OperationCommand_Parser().parseOrExit(args);
-Operation operation = result.getResult().operation();
+@SuperCommand(name = "git")
+abstract class GitCommand {
+
+  @Parameter(index = 0)
+  abstract String command();
+}
+````
+
+The generated parser will return something that returns both a `GitCommand` and a `String[]` of the remaining tokens:
+
+````java
+GitCommand_Parser.GitCommandWithRest result = new GitCommand_Parser().parseOrExit(args);
+String command = result.getResult().command();
 String[] rest = result.getRest();
-switch (operation) {
-      case UPLOAD -> new ArchiveMPU(new UploadArguments_Parser()
-              .parseOrExit(rest)).runUpload();
-      case DOWNLOAD -> {
-          DownloadArguments arguments = new DownloadArguments_Parser()
-                  .parseOrExit(rest);
-          new ArchiveMPU(arguments).runDownload(arguments.downloadPath(), arguments.archiveId());
-      }
+````
+
+The `command` can be inspected, in order to decide what to do with the `rest`:
+
+````java
+if ("add".equals(command)) {
+  GitAddCommand addCommand = new GitAddCommand_Parser().parseOrExit(rest);
+  // ...
+}
+````
+
+where `GitAddCommand` could look like this
+
+````java
+@Command(name = "git-add")
+abstract class GitAddCommand {
+
+  @Parameters
+  abstract List<String> pathspec();
 }
 ````
