@@ -17,14 +17,14 @@ The generated parser will return something that returns both a `GitCommand` and 
 
 ````java
 GitCommand_Parser.GitCommandWithRest result = new GitCommand_Parser().parseOrExit(args);
-String command = result.getResult().command();
+GitCommand gitCommand = result.getResult();
 String[] rest = result.getRest();
 ````
 
 The `command` can be inspected, in order to decide what to do with the `rest`:
 
 ````java
-if ("add".equals(command)) {
+if ("add".equals(gitCommand.command())) {
   GitAddCommand addCommand = new GitAddCommand_Parser().parseOrExit(rest);
   // ...
 }
