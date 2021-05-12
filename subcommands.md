@@ -13,7 +13,7 @@ abstract class GitCommand {
 }
 ````
 
-The generated parser will return something that returns both a `GitCommand` and a `String[]` of the remaining tokens:
+The generated parser will return something that contains both a `GitCommand` and a `String[]` of the remaining tokens:
 
 ````java
 GitCommand_Parser.GitCommandWithRest result = new GitCommand_Parser().parseOrExit(args);
