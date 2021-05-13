@@ -1,6 +1,4 @@
-# Notes for JCommander users
-
-### Basic example
+# Basic JCommander migration
 
 This list-valued parameter from the [jcommander](https://jcommander.org/) documentation
 
@@ -16,7 +14,7 @@ would be written like this:
 abstract List<String> hosts();
 ````
 
-### Type change for optional fields
+# Type change for optional fields
 
 Care must be taken with optional fields, which look like this in JCommander:
 
