@@ -16,7 +16,7 @@ abstract List<String> hosts();
 
 # Type change for optional fields
 
-Care must be taken with optional fields, which look like this in JCommander:
+Care must be taken with optional fields, for example
 
 ````java
 @Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
