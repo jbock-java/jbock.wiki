@@ -25,7 +25,7 @@ private Integer verbose = 1;
 
 jbock does not have a concept of default values. Not even a `null` default!
 
-If you keep using the type `Integer`, for jbock it would mean that this is a required field.
+If you keep using the type `Integer`, for jbock this would mean a "required option".
 
 In order to keep `verbose` an "optional option", the type must change.
 `OptionalInt` or `Optional<Integer>` will work.
