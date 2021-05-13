@@ -27,7 +27,7 @@ jbock does not have a concept of default values. Not even a `null` default!
 
 If you keep using the type `Integer`, for jbock it would mean that this is a required field.
 
-In order to keep `verbose` an optional option, like in the jcommander example, the type must change.
+In order to keep `verbose` an "optional option", the type must change.
 `OptionalInt` or `Optional<Integer>` will work.
 
 ````java
