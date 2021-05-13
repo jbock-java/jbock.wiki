@@ -1,6 +1,6 @@
 # Notes for JCommander users
 
-### Type change for optional fields
+### Basic example
 
 This list-valued parameter from the [jcommander](https://jcommander.org/) documentation
 
@@ -16,7 +16,9 @@ would be written like this:
 abstract List<String> hosts();
 ````
 
-which is easy, but care must be taken with optional fields:
+### Type change for optional fields
+
+Care must be taken with optional fields, which look like this in JCommander:
 
 ````java
 @Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
