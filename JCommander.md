@@ -33,7 +33,7 @@ By contrast, jbock will not assign default values to anything except `java.util.
 In particular, jbock never uses `null` as a default value.
 
 Consequentially, if the option has type `Integer`, jbock *will* treat it as a "required option".
-There isn't an attribute like "required" to change this.
+There isn't an attribute like JCommander's "required" to change this.
 
 In order to make an "optional option" in jbock, the *type* of the option must change.
 `OptionalInt` or `Optional<Integer>` will work.
