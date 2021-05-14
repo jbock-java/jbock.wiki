@@ -16,21 +16,37 @@ abstract List<String> hosts();
 
 # Type change for optional fields
 
-Care must be taken with optional fields, for example
+In JCommander, every parameter that doesn't specify `required = true` is considered optional.
+For example:
 
 ````java
 @Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
 private Integer verbose = 1;
 ````
 
-jbock does not have a concept of default values. Not even a `null` default!
+The default value for such an option is Java's `null` reference.
 
-If you keep using the type `Integer`, for jbock this would mean a "required option".
+By contrast, jbock *does not have* a concept of default values. Not even a `null` default!
 
-In order to keep `verbose` an "optional option", the type must change.
+If your option has the type `Integer`, for jbock this would mean a "required option".
+There isn't a `required` attribute to change this either!
+
+In order to make an "optional option" in jbock, the *type* of the option must change.
 `OptionalInt` or `Optional<Integer>` will work.
+
+Let's have another look at this. This would be an "optional option" in jbock:
 
 ````java
 @Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
 abstract OptionalInt verbose();
 ````
+
+but this would be a "required option":
+
+````java
+@Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
+abstract Integer verbose();
+````
+
+If you were to use `int` instead of `Integer` here, the resulting parser would behave exactly the same.
+There's no default value of `0` for an `int` option, just like there's no default value of `null` for an `Integer` option.
