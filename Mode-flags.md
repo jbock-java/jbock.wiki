@@ -6,4 +6,4 @@ The boolean indicates whether the flag was present on the command line.
 abstract boolean dryRun();
 ````
 
-The type must be `boolean` exactly. `Boolean` or `Optional<Boolean>` will not work.
+The return type must be `boolean` exactly. `Boolean`, `List<Boolean` or `Optional<Boolean>` will not work. There is no way to define a "repeatable mode flag".
