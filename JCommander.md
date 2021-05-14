@@ -29,10 +29,10 @@ private Integer verbose = 1;
 
 The default value for such an option is Java's `null` reference.
 
-By contrast, jbock *does not have* a concept of default values (except for `java.util.Optional`).
-In particular, jbock doesn't use `null` as a default value.
+By contrast, jbock will not assign default values to anything except `java.util.Optional`.
+In particular, jbock never uses `null` as a default value.
 
-If the option has type `Integer`, jbock *will* treat it as a "required option".
+Consequentially, if the option has type `Integer`, jbock *will* treat it as a "required option".
 There isn't even an attribute like "required" to change this.
 
 In order to make an "optional option" in jbock, the *type* of the option must change.
