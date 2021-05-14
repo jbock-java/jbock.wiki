@@ -1,4 +1,4 @@
-# Basic JCommander migration
+# Fields become abstract methods
 
 This list-valued parameter from the [jcommander](https://jcommander.org/) documentation
 
