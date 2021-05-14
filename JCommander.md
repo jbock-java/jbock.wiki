@@ -3,6 +3,7 @@
 This list-valued parameter from the [jcommander](https://jcommander.org/) documentation
 
 ````java
+// JCommander
 @Parameter(names = "--host", description = "The host")
 private List<String> hosts = new ArrayList<>();
 ````
@@ -10,6 +11,7 @@ private List<String> hosts = new ArrayList<>();
 would be written like this:
 
 ````java
+// jbock
 @Option(names = "--host", description = "The host")
 abstract List<String> hosts();
 ````
@@ -17,9 +19,10 @@ abstract List<String> hosts();
 # Type change for optional fields
 
 In JCommander, every parameter that doesn't specify `required = true` is considered optional.
-For example:
+Like this one:
 
 ````java
+// JCommander
 @Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
 private Integer verbose = 1;
 ````
@@ -37,6 +40,7 @@ In order to make an "optional option" in jbock, the *type* of the option must ch
 For example, this would be an "optional option" in jbock:
 
 ````java
+// jbock
 @Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
 abstract OptionalInt verbose();
 ````
@@ -44,6 +48,7 @@ abstract OptionalInt verbose();
 but this would be a "required option":
 
 ````java
+// jbock
 @Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
 abstract Integer verbose();
 ````
