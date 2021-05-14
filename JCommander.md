@@ -32,7 +32,7 @@ The default value for such an option is Java's `null` reference.
 By contrast, jbock *does not have* a concept of default values. Not even a `null` default!
 
 If your option has the type `Integer`, for jbock this would mean a "required option".
-There isn't a `required` attribute to change this either!
+There isn't even an attribute like "required" to change this!
 
 In order to make an "optional option" in jbock, the *type* of the option must change.
 `OptionalInt` or `Optional<Integer>` will work.
