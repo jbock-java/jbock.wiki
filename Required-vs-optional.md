@@ -5,7 +5,7 @@ For an optional option or parameter, use a method that returns one of the "optio
 * `java.util.OptionalLong`
 * `java.util.OptionalDouble`
 
-### If the method does _not_ return one of the optional types, it defines a _required_ option or parameter.
+### If the method does _not_ return one of the optional types, it represents a _required_ option or parameter.
 
 Other types of optional, like guava, are not supported.
 
