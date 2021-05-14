@@ -34,7 +34,7 @@ There isn't a `required` attribute to change this either!
 In order to make an "optional option" in jbock, the *type* of the option must change.
 `OptionalInt` or `Optional<Integer>` will work.
 
-Let's have another look at this. This would be an "optional option" in jbock:
+For example, this would be an "optional option" in jbock:
 
 ````java
 @Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
