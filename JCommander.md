@@ -58,4 +58,4 @@ but this would be a "required option":
 abstract Integer verbose();
 ````
 
-If the primitive type `int` were to be used instead of `Integer`, the result would be similar. The generated parser would consider `int verbose` a required option. jbock will not assume a default value of `0` for an `int` option, just like it won't assume a default value of `null` for an `Integer` option.
+If the primitive type `int` were to be used instead of `Integer`, the result would be similar. The generated parser would consider `int verbose` a required option. jbock does not assume a default value of `0` for an `int` option, just like it doesn't assume a default value of `null` for an `Integer` option.
