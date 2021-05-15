@@ -63,4 +63,9 @@ but this would be a "required option":
 abstract Integer verbose();
 ````
 
-Here, if the primitive type `int` were to be used instead of `Integer`, the result would be similar. The generated parser would consider `int verbose` a required option. jbock does not assume a default value of `0` for an `int` option, just like it doesn't assume a default value of `null` for an `Integer` option.
+Note how similar jbock's required option is to the JCommander example.
+
+When migrating non-repeatable options or parameters, think about the option type.
+Use an "optional type" unless the `required = true` attribute is set.
+
+In the "required" example, if the primitive type `int` were to be used instead of `Integer`, the result would be similar. The generated parser would consider `int verbose` a required option. jbock does not assume a default value of `0` for an `int` option, just like it doesn't assume a default value of `null` for an `Integer` option.
