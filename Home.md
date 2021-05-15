@@ -6,3 +6,4 @@ Notable pages:
 * [subcommands](https://github.com/h908714124/jbock/wiki/subcommands)
 * [What is generated?](https://github.com/h908714124/jbock/wiki/What-is-generated%3F)
 * [Terminal width](https://github.com/h908714124/jbock/wiki/Terminal-width)
+* [picocli](https://github.com/h908714124/jbock/wiki/picocli)
