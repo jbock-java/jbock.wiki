@@ -23,7 +23,7 @@ Like this one:
 
 ````java
 // JCommander
-@Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
+@Parameter(names = { "-v", "--verbose" }, description = "Level of verbosity")
 private Integer verbose = 1;
 ````
 
@@ -46,7 +46,7 @@ For example, this would be an "optional option" in jbock:
 
 ````java
 // jbock
-@Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
+@Parameter(names = { "-v", "--verbose" }, description = "Level of verbosity")
 abstract OptionalInt verbose();
 ````
 
@@ -54,8 +54,8 @@ but this would be a "required option":
 
 ````java
 // jbock
-@Parameter(names = { "-log", "-verbose" }, description = "Level of verbosity")
+@Parameter(names = { "-v", "--verbose" }, description = "Level of verbosity")
 abstract Integer verbose();
 ````
 
-If the primitive type `int` were to be used instead of `Integer`, the result would be similar. The generated parser would consider `int verbose` a required option. jbock does not assume a default value of `0` for an `int` option, just like it doesn't assume a default value of `null` for an `Integer` option.
+Here, if the primitive type `int` were to be used instead of `Integer`, the result would be similar. The generated parser would consider `int verbose` a required option. jbock does not assume a default value of `0` for an `int` option, just like it doesn't assume a default value of `null` for an `Integer` option.
