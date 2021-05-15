@@ -16,6 +16,11 @@ would be written like this:
 abstract List<String> hosts();
 ````
 
+which makes migration easy for repeatable options.
+Most options however are not repeatable, but optional,
+and here jbock's behaviour might be slightly surprising at first.
+Read on.
+
 # Type change for optional fields
 
 In JCommander, every parameter that doesn't specify `required = true` is considered *optional*.
