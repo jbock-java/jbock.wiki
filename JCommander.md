@@ -57,5 +57,5 @@ but this would be a "required option":
 abstract Integer verbose();
 ````
 
-If you were to use `int` instead of `Integer` here, the resulting parser would behave exactly the same.
+If `int` was used instead of `Integer` here, the resulting parser would behave exactly the same.
 There's no default value of `0` for an `int` option, just like there's no default value of `null` for an `Integer` option.
