@@ -57,5 +57,4 @@ but this would be a "required option":
 abstract Integer verbose();
 ````
 
-If `int` was used instead of `Integer` here, the resulting parser would behave exactly the same.
-There's no default value of `0` for an `int` option, just like there's no default value of `null` for an `Integer` option.
+If `int` was used instead of `Integer` here, the resulting parser would behave exactly the same. jbock will not assume a default value of `0` for an `int` option, just like it won't assume a default value of `null` for an `Integer` option.
