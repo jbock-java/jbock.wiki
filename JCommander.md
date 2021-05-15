@@ -3,7 +3,7 @@
 This list-valued parameter from the [jcommander](https://jcommander.org/) documentation
 
 ````java
-// JCommander
+// JCommander: repeatable option
 @Parameter(names = "--host", description = "The host")
 private List<String> hosts = new ArrayList<>();
 ````
@@ -11,7 +11,7 @@ private List<String> hosts = new ArrayList<>();
 would be written like this:
 
 ````java
-// jbock
+// jbock: repeatable option
 @Option(names = "--host", description = "The host")
 abstract List<String> hosts();
 ````
@@ -27,7 +27,7 @@ In JCommander, every parameter that doesn't specify `required = true` is conside
 Like this one:
 
 ````java
-// JCommander
+// JCommander: optional option
 @Parameter(names = { "-v", "--verbose" }, description = "Level of verbosity")
 private Integer verbose = 1;
 ````
@@ -50,7 +50,7 @@ In order to make an "optional option" in jbock, the *type* of the option must ch
 For example, this would be an "optional option" in jbock:
 
 ````java
-// jbock
+// jbock: optional option
 @Parameter(names = { "-v", "--verbose" }, description = "Level of verbosity")
 abstract OptionalInt verbose();
 ````
@@ -58,7 +58,7 @@ abstract OptionalInt verbose();
 but this would be a "required option":
 
 ````java
-// jbock
+// jbock: required option
 @Parameter(names = { "-v", "--verbose" }, description = "Level of verbosity")
 abstract Integer verbose();
 ````
