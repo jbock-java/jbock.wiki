@@ -63,6 +63,8 @@ but this would be a "required option":
 abstract Integer verbose();
 ````
 
+[[images/warning.png]]
+
 Note how similar jbock's required option is to the JCommander example.
 When migrating non-repeatable options or parameters, ask yourself if it is required or not.
 Then choose the appropriate type. For most options, the correct type will be `Optional<Something>`!
