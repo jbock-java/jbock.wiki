@@ -29,10 +29,11 @@ private Integer verbose = 1;
 
 If the `verbose` option is not present in the input array,
 a default value is used.
-In this case, the default value is set to the number `1`.
-If no such explicit default value is defined, Java's `null` reference will serve as the default value.
+In this case, the default value is the number `1`.
+If no such explicit default value were defined, Java's `null` reference would be the default.
 
-By contrast, jbock will not assign default values to anything except `java.util.Optional`.
+By contrast, jbock does not assign default values to anything, except `java.util.Optional`
+and its cousins `OptionalInt`, `OptionalLong` and `OptionalDouble`.
 In particular, jbock never uses `null` as a default value.
 
 Consequentially, if the option has type `Integer`, jbock *will* treat it as a "required option".
