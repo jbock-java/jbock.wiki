@@ -23,7 +23,7 @@ Read on.
 
 # Type change for optional fields
 
-In JCommander, every parameter that doesn't specify `required = true` is considered *optional*.
+In JCommander, every option or parameter that doesn't set the attribute `required = true` is considered *optional*.
 Like this one:
 
 ````java
