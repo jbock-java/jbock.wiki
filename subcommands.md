@@ -40,3 +40,7 @@ abstract class GitAddCommand {
   abstract List<String> pathspec();
 }
 ````
+
+### See also
+
+* [@Command vs @SuperCommand](https://github.com/h908714124/jbock/wiki/@Command-vs-@SuperCommand)
