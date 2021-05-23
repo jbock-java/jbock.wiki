@@ -1,4 +1,5 @@
-The SuperCommand annotation generates a similar parser, but there are some important differences:
+The SuperCommand annotation was added to enable git-like command/subcommand structures.
+It generates a similar parser, but there are some important differences.
 
 ````java
 @SuperCommand(name = "git")
@@ -16,3 +17,7 @@ abstract class GitMainCommand {
 * The double-dash is not recognized as a special token. So, if the input array is `{ "--" }`, the `command` will be `"--"`.
 * There must be at least one `@Parameter` annotation.
 * There may not be a `@Parameters` annotation.
+
+### See also
+
+* [subcommands](https://github.com/h908714124/jbock/wiki/subcommands)
