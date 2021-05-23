@@ -2,7 +2,7 @@ The `@SuperCommand` annotation can be used to create a command/subcommand struct
 The parser that's created by a `@SuperCommand` will stop parsing after the last `@Parameter` was read,
 and return the remaining tokens as a `String[]` array. This array can then be passed to a `@Command` or even another `@SuperCommand`.
 
-Let's try to do a git-like interface with this.
+Let's try to create a git-like interface with this.
 
 ````java
 @SuperCommand(name = "git")
