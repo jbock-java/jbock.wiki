@@ -1,5 +1,5 @@
 The SuperCommand annotation was added to enable git-like command/subcommand structures.
-It generates a similar parser, but there are some important differences.
+It generates a similar parser, with some subtle differences.
 
 ````java
 @SuperCommand(name = "git")
