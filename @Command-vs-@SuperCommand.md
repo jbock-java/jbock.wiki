@@ -13,7 +13,7 @@ abstract class GitMainCommand {
 }
 ````
 
-* The generated parser will stop parsing after the last `@Parameter` was read, and return the remaining input tokens as an array of strings. So, on the command line, the last option must come before the last parameter.
+* The generated parser will stop parsing after the last `@Parameter` was read, and return the remaining input tokens as an array of strings. So, in the input array, the last option must come before the last parameter.
 * The `@Parameter` annotation cannot be used in a SuperCommand.
 * The double-dash is not recognized as a special token. So, if the input array is `{ "--" }`, the parameter `"--"` will be read.
 * There may not be a `@Parameters` annotation.
