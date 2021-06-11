@@ -1,11 +1,12 @@
-The `@SuperCommand` annotation can be used to create a command/subcommand structure.
-The parser that's created by a `@SuperCommand` will stop parsing after the last `@Parameter` was read,
-and return the remaining tokens as a `String[]` array. This array can then be passed to a `@Command` or even another `@SuperCommand`.
+The `superCommand` attribute can be used to create a command/subcommand structure.
+When `superCommand` is `true`, the parser will stop parsing after the last positional parameter was read,
+and return the remaining tokens as an array of strings.
+This array can be passed to another command parser.
 
 Let's try to create a git-like interface with this.
 
 ````java
-@SuperCommand(name = "git")
+@Command(name = "git", superCommand = true)
 abstract class GitCommand {
 
   @Parameter(index = 0)
@@ -16,7 +17,7 @@ abstract class GitCommand {
 The generated parser will return something that contains both a `GitCommand` and a `String[]` of the remaining tokens:
 
 ````java
-GitCommand_Parser.GitCommandWithRest result = new GitCommand_Parser().parseOrExit(args);
+GitCommandParser.GitCommandWithRest result = new GitCommandParser().parseOrExit(args);
 GitCommand gitCommand = result.getResult();
 String[] rest = result.getRest();
 ````
@@ -43,4 +44,4 @@ abstract class GitAddCommand {
 
 ### See also
 
-* [@Command vs @SuperCommand](https://github.com/h908714124/jbock/wiki/@Command-vs-@SuperCommand)
+* [superCommand](https://github.com/h908714124/jbock/wiki/superCommand)
