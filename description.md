@@ -12,9 +12,11 @@ abstract List<String> hosts();
 and then passing a map of messages to the generated parser as follows:
 
 ````java
-new DeleteCommand_Parser()
-  .withMessages(Collections.singletonMap("host", "The host"))
-  .parseOrExit(args);
+new DeleteCommandParser().parse(args)
+  .orElseThrow(notSuccess ->
+    StandardErrorHandler.builder(notSuccess)
+      .withMessages(Collections.singletonMap("host", "The host"))
+      .build().handle());
 ````
 
 If both are defined, and the bundle contains the given key, `bundleKey` takes precedence over `description`.
