@@ -7,8 +7,8 @@ Instead, the multiplicity is determined by the parameter type.
 
 #### Skew table A: Auto conversion
 
-Item type                      | Multiplicity          | Arity (if `@Option`)
------------------------------- | --------------------- | ----------
+Item type                      | Multiplicity          | Arity (options)
+------------------------------ | --------------------- | -------------------
 `boolean`                      | `0..1` (optional)     | nullary (mode flag)
 `Optional<A>`                  | `0..1` (optional)     | unary
 `Optional{Int,Long,Double}`    | `0..1` (optional)     | unary
@@ -33,12 +33,12 @@ A converter class must implement `Function<String, E>` or `Supplier<Function<Str
 When the converter attribute is set,
 then the multiplicity is determined by looking at both the return type and the converter type.
 
-Converter type                                  | Item type                            | Multiplicity
------------------------------------------------ | ------------------------------------ | ------------
-Function&lt;String, `M`&gt;                     | `Optional<M>`                        | `0..1` (optional)
-Function&lt;String, `{Integer,Long,Double}`&gt; | `Optional{Int,Long,Double}`          | `0..1` (optional)
-Function&lt;String, `M`&gt;                     | `List<M>`                            | `0..n` (repeatable)
-Function&lt;String, `M`&gt;                     | `M`                                  | `1` (required)
-Function&lt;String, `{Integer,Float,...}`&gt;   | `{int,float,...}`                    | `1` (required)
+Converter type                       | Item type                            | Multiplicity         | Arity (options)
+------------------------------------ | ------------------------------------ | -------------------- | ---------------
+String -&gt; `M`                     | `Optional<M>`                        | `0..1` (optional)    | unary
+String -&gt; `{Integer,Long,Double}` | `Optional{Int,Long,Double}`          | `0..1` (optional)    | unary
+String -&gt; `M`                     | `List<M>`                            | `0..n` (repeatable)  | unary
+String -&gt; `M`                     | `M`                                  | `1` (required)       | unary
+String -&gt; `{Integer,Float,...};   | `{int,float,...}`                    | `1` (required)       | unary
 
 When none of these rules apply, compilation will fail.
