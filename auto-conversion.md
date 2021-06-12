@@ -1,2 +1,2 @@
 See [here](https://github.com/h908714124/jbock-docgen/blob/master/src/main/java/com/example/hello/JbockAutoTypes.java)
-for the list of "auto types" that are converted automatically.
+for the list of "auto types" that are converted automatically. For all other types, use a [converter](https://github.com/jbock-java/jbock/wiki/converter).
