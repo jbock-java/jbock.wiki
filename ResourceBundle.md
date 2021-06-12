@@ -7,7 +7,7 @@ public static void main(String[] args) {
   DeleteCommand command = new DeleteCommandParser().parse(args)
       .orElseThrow(notSuccess ->
         StandardErrorHandler.builder(notSuccess)
-         .withMessageMap(toMap(bundle))
+         .withMessages(toMap(bundle))
          .build().handle());
   // ...
 }
