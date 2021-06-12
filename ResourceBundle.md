@@ -4,9 +4,11 @@ with a map created from the bundle:
 ````java
 public static void main(String[] args) {
   ResourceBundle bundle = ResourceBundle.getBundle("myResource");
-  DeleteCommand c = new DeleteCommandParser()
-    .withMessageMap(toMap(bundle))
-    .parseOrExit(args);
+  DeleteCommand command = new DeleteCommandParser().parse(args)
+      .orElseThrow(notSuccess ->
+        StandardErrorHandler.builder(notSuccess)
+         .withMessageMap(toMap(bundle))
+         .build().handle());
   // ...
 }
 
