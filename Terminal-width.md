@@ -6,7 +6,10 @@ If you have a library like [jline](https://github.com/jline/jline3) to determine
 public static void main(String[] args) {
     int width = TerminalBuilder.terminal().getWidth();
     DeleteCommand command = new DeleteCommandParser()
-        .withTerminalWidth(width)
-        .parseOrExit(args);
+        .parse(args)
+        .orElseThrow(notSuccess ->
+          StandardErrorHandler.builder(notSuccess)
+           .withTerminalWidth(width)
+           .build().handle());
 }
 ````
