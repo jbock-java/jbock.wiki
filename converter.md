@@ -39,6 +39,6 @@ String -&gt; `M`                     | `Optional<M>`                        | `0
 String -&gt; `{Integer,Long,Double}` | `Optional{Int,Long,Double}`          | `0..1` (optional)    | unary
 String -&gt; `M`                     | `List<M>`                            | `0..n` (repeatable)  | unary
 String -&gt; `M`                     | `M`                                  | `1` (required)       | unary
-String -&gt; `{Integer,Float,...};   | `{int,float,...}`                    | `1` (required)       | unary
+String -&gt; `{Integer,Float,...}`   | `{int,float,...}`                    | `1` (required)       | unary
 
 When none of these rules apply, compilation will fail.
