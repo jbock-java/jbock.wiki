@@ -4,7 +4,7 @@ with a map created from the bundle:
 ````java
 public static void main(String[] args) {
   ResourceBundle bundle = ResourceBundle.getBundle("myResource");
-  DeleteCommand c = new DeleteCommand_Parser()
+  DeleteCommand c = new DeleteCommandParser()
     .withMessageMap(toMap(bundle))
     .parseOrExit(args);
   // ...
