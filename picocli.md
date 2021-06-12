@@ -5,6 +5,5 @@ There's an in-depth look at this on the [JCommander](https://github.com/h9087141
 Here's a list of things that jbock might be doing better than picocli:
 
 * The generated parser is much smaller than picocli, can be as small as 206 lines / 5.5kB in source form, if you define few options. For comparison, picocli is currently around 18.4k lines / 1.2MB.
-* No runtime dependency.
 * You can read and debug your parsing loop directly.
 * Parser configuration is validated at compile time, so that's one less thing to worry about.
