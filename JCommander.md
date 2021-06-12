@@ -35,16 +35,17 @@ private Integer verbose = 1;
 If the `verbose` option is not present in the input array,
 a default value is used.
 In this case, the default value is the number `1`.
-If no such explicit default value were defined, Java's `null` reference would be the default.
+If no such explicit default value were defined, Java's `null` reference would be used as a fallback.
 
 By contrast, jbock does not assign default values to anything, except `java.util.Optional`
 and its cousins `OptionalInt`, `OptionalLong` and `OptionalDouble`.
 In particular, jbock never uses `null` as a default value.
 
-Consequentially, if the option's type is `Integer`, jbock *will* treat it as a "required option".
+Consequentially, if the option's type is `Integer`, jbock *will* treat it as a "required option"
+(multiplicity = `1`).
 There isn't an attribute like JCommander's "required" to change this.
 
-In order to make an "optional option" in jbock, the *type* of the option must change.
+In order to make an "optional option" (multiplicity = `0..1`) in jbock, the *type* of the option must change.
 `OptionalInt` or `Optional<Integer>` will work.
 
 For example, this would be an "optional option" in jbock:
