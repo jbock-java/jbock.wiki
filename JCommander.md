@@ -68,7 +68,7 @@ abstract Integer verbose();
 <table>
 <tr>
 <td>[[images/warning.png]]</td>
-<td>Note how similar jbock's required option is to the JCommander example. When migrating a non-repeatable option or parameter, ask yourself if it is required or not. Then choose the appropriate type. For most options, the correct type will be <code>Optional&lt;Something&gt;</code>.</td>
+<td>Note how similar jbock's required option is to the JCommander example. When migrating a non-repeatable option or parameter, ask yourself if it is required or not. Then choose the appropriate type. For a named option, the correct type will probably be <code>Optional&lt;Something&gt;</code>.</td>
 </tr>
 </table>
 
