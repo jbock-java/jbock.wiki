@@ -1,16 +1,16 @@
-Command and SuperCommand classes can inherit annotated methods from abstract ancestor classes.
+Command classes can inherit annotated methods from ancestor classes and interfaces.
 
 Like this:
 
 ````java
-abstract class VerboseCommand {
+interface VerboseCommand {
 
     @Option(names = {"-v", "--verbosity"})
-    abstract OptionalInt verbosity();
+    OptionalInt verbosity();
 }
 
 @Command
-abstract class DeleteCommand extends VerboseCommand {
+abstract class DeleteCommand implements VerboseCommand {
 
     @Parameter(index = 0)
     abstract Path path();
