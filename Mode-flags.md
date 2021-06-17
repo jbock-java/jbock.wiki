@@ -1,4 +1,4 @@
-An `@Option` of type `boolean` is interpreted as a mode flag.
+An `@Option` of type `boolean` is interpreted as a mode flag, a.k.a nullary option.
 The boolean indicates whether the flag was present on the command line.
 
 ````java
