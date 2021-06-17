@@ -1,7 +1,7 @@
 Option clustering for unix-type flags is supported.
 
 If mode flags `-x` and `-z`, and a unary option `-f` are defined,
-the user can write this:
+the following is valid input
 
 ````sh
 tar -xzf file.tgz
