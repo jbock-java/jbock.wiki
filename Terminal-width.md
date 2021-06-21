@@ -4,11 +4,15 @@ If you have a library like [jline](https://github.com/jline/jline3) to determine
 
 ````java
 public static void main(String[] args) {
-    int width = TerminalBuilder.terminal().getWidth();
-    DeleteCommand command = new DeleteCommandParser().parse(args)
-        .orElseThrow(notSuccess ->
-          StandardErrorHandler.builder(notSuccess)
-           .withTerminalWidth(width)
-           .build().handle());
+  int width = TerminalBuilder.terminal().getWidth();
+  DeleteCommand command = new DeleteCommandParser().parse(args)
+    .orElseThrow(notSuccess -> {
+      int code = StandardErrorHandler.builder()
+          .withTerminalWidth(width)
+          .build().handle(notSuccess);
+      System.exit(code);
+      return new RuntimeException();
+    });
+  // ...
 }
 ````
