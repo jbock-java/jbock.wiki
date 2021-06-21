@@ -7,8 +7,8 @@ public static void main(String[] args) {
   DeleteCommand command = new DeleteCommandParser().parse(args)
       .orElseThrow(notSuccess -> {
         int code = StandardErrorHandler.builder()
-         .withMessages(toMap(bundle))
-         .build().handle(notSuccess);
+           .withMessages(toMap(bundle))
+           .build().handle(notSuccess);
         System.exit(code);
         return new RuntimeException();
      });
