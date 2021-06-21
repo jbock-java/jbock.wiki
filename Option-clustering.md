@@ -22,7 +22,14 @@ but please note that `=` is not part of the syntax.
 The following passes `=file.tgz` as the file name, which might not be what you want:
 
 ````sh
-tar -xzf=file.tgz
+tar -xzf=file.tgz # File == '=file.tgz'
+````
+
+Of course, when a gnu-style name like `--file` is used instead of `-f`, `=` is valid
+syntax to separate the value from the option name:
+
+````sh
+tar -xz --file=file.tgz # File == 'file.tgz'
 ````
 
 Set `@Command(unixClustering = false)` to disable unix clustering.
