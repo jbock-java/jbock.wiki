@@ -17,7 +17,7 @@ abstract List<String> hosts();
 ````
 
 which makes migration easy for repeatable options.
-Most options however are not repeatable, but optional,
+Most options however are not repeatable (multiplicity = `0..*`), but optional (multiplicity = `0..1`),
 and here jbock's behaviour might be slightly surprising at first.
 
 
