@@ -1,7 +1,7 @@
 Option clustering for unix-type flags is supported.
 
-If mode flags `-x` and `-z`, and a unary option `-f` are defined,
-the following is valid input
+Assume that mode flags `-x` and `-z` are defined, as well as a unary option `-f`.
+Then the following is valid input:
 
 ````sh
 tar -xzf file.tgz
@@ -12,7 +12,7 @@ which is shorter than having to type out each option name in full:
 tar -x -z -f file.tgz
 ````
 
-The "attached" style of passing the file argument also works
+The "attached" style of passing the file argument also works:
 
 ````sh
 tar -xzffile.tgz
