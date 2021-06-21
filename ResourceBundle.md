@@ -5,10 +5,13 @@ with a map created from the bundle:
 public static void main(String[] args) {
   ResourceBundle bundle = ResourceBundle.getBundle("myResource");
   DeleteCommand command = new DeleteCommandParser().parse(args)
-      .orElseThrow(notSuccess ->
-        StandardErrorHandler.builder(notSuccess)
+      .orElseThrow(notSuccess -> {
+        int code = StandardErrorHandler.builder()
          .withMessages(toMap(bundle))
-         .build().handle());
+         .build().handle(notSuccess));
+        System.exit(code);
+        return new RuntimeException();
+     });
   // ...
 }
 
