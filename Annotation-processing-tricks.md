@@ -1,4 +1,4 @@
-A fast way to re-run the annotation processor is via gradle `classes` task.
+A fast way to re-run the annotation processor is via gradle `classes` task, or maven `compile` task.
 
 Like this (or from IDE):
 
