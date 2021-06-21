@@ -8,7 +8,7 @@ public static void main(String[] args) {
       .orElseThrow(notSuccess -> {
         int code = StandardErrorHandler.builder()
          .withMessages(toMap(bundle))
-         .build().handle(notSuccess));
+         .build().handle(notSuccess);
         System.exit(code);
         return new RuntimeException();
      });
