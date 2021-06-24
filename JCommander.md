@@ -52,7 +52,7 @@ For example, the following would look like an "optional option" to jbock:
 
 ````java
 // jbock: optional option
-@Parameter(names = { "-v", "--verbose" }, description = "Level of verbosity")
+@Option(names = { "-v", "--verbose" }, description = "Level of verbosity")
 abstract OptionalInt verbose();
 ````
 
@@ -60,7 +60,7 @@ but this looks like a "required option":
 
 ````java
 // jbock: required option
-@Parameter(names = { "-v", "--verbose" }, description = "Level of verbosity")
+@Option(names = { "-v", "--verbose" }, description = "Level of verbosity")
 abstract Integer verbose();
 ````
 
