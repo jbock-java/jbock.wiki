@@ -33,7 +33,7 @@ private Integer verbose = 1;
 ````
 
 If the `verbose` option is not present in the input array,
-JCommander injects a default value.
+JCommander injects a default value into the command instance.
 In this case, the default value is the number `1`.
 If no such explicit default value were defined, Java's `null` reference would be injected instead.
 
