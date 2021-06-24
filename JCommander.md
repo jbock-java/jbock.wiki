@@ -33,13 +33,13 @@ private Integer verbose = 1;
 ````
 
 If the `verbose` option is not present in the input array,
-a default value is used.
+JCommander injects a default value.
 In this case, the default value is the number `1`.
-If no such explicit default value were defined, Java's `null` reference would be used as a fallback.
+If no such explicit default value were defined, Java's `null` reference would be injected instead.
 
-By contrast, jbock does not assign default values to anything, except `java.util.Optional`
+By contrast, jbock does not inject default values, except for `java.util.Optional`
 and its cousins `OptionalInt`, `OptionalLong` and `OptionalDouble`.
-In particular, jbock never uses `null` as a default value.
+In particular, jbock never injects `null`.
 
 Consequentially, if the option's type is `Integer`, jbock *will* treat it as a "required option"
 (multiplicity = `1`).
