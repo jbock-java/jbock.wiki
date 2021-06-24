@@ -43,7 +43,7 @@ In particular, jbock never injects `null`.
 
 Consequentially, if the option's type is `Integer`, jbock *will* treat it as a "required option"
 (multiplicity = `1`).
-There isn't an attribute like JCommander's "required" to change this.
+There isn't an attribute like JCommander's "required = false" to change this.
 
 In order to make an "optional option" (multiplicity = `0..1`) in jbock, the *type* of the option must change.
 `OptionalInt` or `Optional<Integer>` will work.
