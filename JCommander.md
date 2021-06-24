@@ -48,7 +48,7 @@ There isn't an attribute like JCommander's "required" to change this.
 In order to make an "optional option" (multiplicity = `0..1`) in jbock, the *type* of the option must change.
 `OptionalInt` or `Optional<Integer>` will work.
 
-For example, this would be an "optional option" in jbock:
+For example, the following would look like an "optional option" to jbock:
 
 ````java
 // jbock: optional option
