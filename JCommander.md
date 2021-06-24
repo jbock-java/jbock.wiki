@@ -56,7 +56,7 @@ For example, the following would look like an "optional option" to jbock:
 abstract OptionalInt verbose();
 ````
 
-but this would be a "required option":
+but this looks like a "required option":
 
 ````java
 // jbock: required option
