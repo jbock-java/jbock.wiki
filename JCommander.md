@@ -16,9 +16,9 @@ would be written like this:
 abstract List<String> hosts();
 ````
 
-which makes migration easy for repeatable options.
-Most options however are not repeatable (multiplicity = `0..*`), but optional (multiplicity = `0..1`),
-and here jbock's behaviour might be slightly surprising at first.
+which makes migration pretty straightforward for *repeatable* options.
+Most options however are neither repeatable (multiplicity = `0..*`) nor required (multiplicity = `1`),
+but *optional* (multiplicity = `0..1`).
 
 
 # Type change for optional fields
