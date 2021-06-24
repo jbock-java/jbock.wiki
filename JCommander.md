@@ -71,6 +71,8 @@ abstract Integer verbose();
 <td>[[images/warning.png]]</td>
 <td>Note how similar jbock's <em>required</em> option is to JCommander's <em>optional</em> option. When migrating a non-repeatable option or parameter, ask yourself if it is required or not. Then choose the appropriate type. Since most named option are <em>optional</em>, the correct type will probably be <code>Optional&lt;Something&gt;</code>.</td>
 </tr>
+<td>[[images/warning.png]]</td>
+<td>In the &quot;jbock: required option&quot; example, if the primitive type <code>int</code> were to be used instead of <code>Integer</code>, the result would be similar. The generated parser would consider <code>abstract int verbose()</code> a <em>required</em> option.</td>
+</tr>
 </table>
 
-In the "required" example, if the primitive type `int` were to be used instead of `Integer`, the result would be similar. The generated parser would consider `abstract int verbose()` a *required* option.
