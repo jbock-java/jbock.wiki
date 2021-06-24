@@ -73,4 +73,4 @@ abstract Integer verbose();
 </tr>
 </table>
 
-In the "required" example, if the primitive type `int` were to be used instead of `Integer`, the result would be similar. The generated parser would consider `abstract int verbose()` a *required* option. jbock does not inject a default value of `0` for an `int` option, just like it does not inject a default value of `null` for an `Integer` option.
+In the "required" example, if the primitive type `int` were to be used instead of `Integer`, the result would be similar. The generated parser would consider `abstract int verbose()` a *required* option. jbock does not inject a default value of `0` for an `int` option
