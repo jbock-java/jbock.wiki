@@ -33,7 +33,7 @@ A converter class must implement `Function<String, E>` or `Supplier<Function<Str
 When the converter attribute is set,
 then the multiplicity is determined by looking at both the return type and the converter type.
 
-Converter type                       | Item type                            | Multiplicity         | Arity (options)
+Converter type                       | (option\|param) type                 | Multiplicity         | Arity (if option)
 ------------------------------------ | ------------------------------------ | -------------------- | ---------------
 String -&gt; `M`                     | `Optional<M>`                        | `0..1` (optional)    | unary
 String -&gt; `{Integer,Long,Double}` | `Optional{Int,Long,Double}`          | `0..1` (optional)    | unary
