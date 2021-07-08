@@ -7,9 +7,9 @@ Instead, the multiplicity is determined by the parameter type.
 
 #### Skew table A: Auto conversion
 
-Item type                      | Multiplicity          | Arity (options)
+Item type                      | Multiplicity          | Arity (if option)
 ------------------------------ | --------------------- | -------------------
-`boolean`                      | `0..1` (optional)     | nullary (mode flag)
+`boolean`                      | `0..1` (optional)     | nullary
 `Optional<A>`                  | `0..1` (optional)     | unary
 `Optional{Int,Long,Double}`    | `0..1` (optional)     | unary
 `List<A>`                      | `0..*` (repeatable)   | unary
