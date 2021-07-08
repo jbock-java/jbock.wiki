@@ -1,4 +1,4 @@
-In the [DeleteCommand](https://github.com/h908714124/jbock) example,
+In the [DeleteCommand](https://github.com/jbock-java/jbock) example,
 the `path` parameter is *required*,
 while `verbosity` is *optional*.
 The `@Parameter` and `@Option` annotations do not have boolean attributes like
