@@ -5,7 +5,10 @@ If you have a library like [jline](https://github.com/jline/jline3) to determine
 ````java
 public static void main(String[] args) {
   int width = TerminalBuilder.terminal().getWidth();
-  DeleteCommand command = new DeleteCommandParser().parse(args)
+  ParseRequest parseRequest = ParseRequest.standardBuilder(args)
+      .withHelpRequested(args.length == 0 || "--help".equals(args[0]))
+      .build();
+  DeleteCommand command = new DeleteCommandParser().parse(parseRequest)
     .orElseThrow(notSuccess -> {
       int code = StandardErrorHandler.builder()
           .withTerminalWidth(width)
