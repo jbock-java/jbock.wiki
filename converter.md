@@ -7,7 +7,7 @@ Instead, the multiplicity is determined by the parameter type.
 
 #### Skew table A: Auto conversion
 
-(option|param) type            | Multiplicity          | Arity (if option)
+(option\|param) type           | Multiplicity          | Arity (if option)
 ------------------------------ | --------------------- | -------------------
 `boolean`                      | `0..1` (optional)     | nullary
 `Optional<A>`                  | `0..1` (optional)     | unary
