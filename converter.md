@@ -42,3 +42,5 @@ String -&gt; `M`                     | `M`                                  | `1
 String -&gt; `{Integer,Float,...}`   | `{int,float,...}`                    | `1` (required)       | unary
 
 When none of these rules apply, compilation will fail.
+
+Note for gradle users: Only changes in `@Command` annotated classes trigger the annotation processing. Changing a converter class which is not an inner class of the `@Command` class may not trigger the annotation processing. Invoke `gradle clean` to ensure full processing.
