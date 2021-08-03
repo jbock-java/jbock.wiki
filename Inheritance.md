@@ -16,3 +16,6 @@ abstract class DeleteCommand implements VerboseCommand {
     abstract Path path();
 }
 ````
+
+Note for gradle users: Only changes in `@Command` or `@Converter`-annotated classes trigger the annotation processing.
+In this example, changing class `VerboseCommand` will *not* trigger the annotation processing. Invoke `gradle clean` to ensure full processing.
