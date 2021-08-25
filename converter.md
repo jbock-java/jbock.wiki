@@ -4,7 +4,7 @@ Instead, the multiplicity is determined by the return type of the annotated meth
 
 #### Multiplicity table
 
-(option\|param) type           | Multiplicity          | Arity (if option)
+return type                    | Multiplicity          | Arity (if option)
 ------------------------------ | --------------------- | -------------------
 `boolean`                      | `0..1` (optional)     | nullary(*)
 `Optional<A>`                  | `0..1` (optional)     | unary
