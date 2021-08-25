@@ -15,8 +15,8 @@ Instead, the multiplicity is determined by the parameter type.
 `List<A>`                      | `0..*` (repeatable)   | unary
 `A` (exact match)              | `1` (required)        | unary
 
-where `A` must be one of the
+where `A` is either one of the
 [auto types](https://github.com/h908714124/jbock-docgen/blob/master/src/main/java/com/example/hello/JbockAutoTypes.java),
-otherwise compilation will fail.
+or, if the `converter` attribute is present, the return type of the converter.
 
-(*) only available when the `converter` Attribute is not set
+(*) only available when the `converter` attribute is absent
