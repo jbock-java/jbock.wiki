@@ -1,9 +1,6 @@
-In the [DeleteCommand](https://github.com/jbock-java/jbock) example,
-the `path` parameter is *required*,
-while `verbosity` is *optional*.
 The `@Parameter` and `@Option` annotations do not have boolean attributes like
 `required` or `optional`.
-Instead, the multiplicity is determined by the parameter type.
+Instead, the multiplicity is determined by the return type of the annotated method.
 
 #### Multiplicity table
 
