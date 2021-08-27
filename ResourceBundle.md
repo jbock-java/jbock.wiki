@@ -4,12 +4,12 @@ with a map created from the bundle:
 ````java
 public static void main(String[] args) {
   ResourceBundle bundle = ResourceBundle.getBundle("myResource");
-  DeleteCommand command = new DeleteCommandParser().parse(args)
-      .orElseThrow(notSuccess -> {
-        int code = StandardErrorHandler.builder()
+  DeleteCommand command = new DeleteCommandParser().parse(List.of(args))
+      .orElseThrow(failure -> {
+        StandardErrorHandler.builder()
            .withMessages(toMap(bundle))
-           .build().handle(notSuccess);
-        System.exit(code);
+           .build().printErrorMessage(notSuccess);
+        System.exit(1);
         return new RuntimeException();
      });
   // ...
