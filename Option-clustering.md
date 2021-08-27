@@ -1,5 +1,3 @@
-Option clustering for unix-type flags is supported.
-
 Assume that mode flags (aka nullary options) `-x` and `-z` are defined, as well as a unary option `-f`.
 Then the following is valid input:
 
