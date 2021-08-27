@@ -31,5 +31,3 @@ syntax to separate the value from the option name:
 ````sh
 tar -xz --file=file.tgz   # 'file.tgz'
 ````
-
-Set `@Command(unixClustering = false)` to disable option clustering.
