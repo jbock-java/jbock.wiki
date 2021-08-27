@@ -10,7 +10,7 @@ which is shorter than having to type out each option name in full:
 tar -x -z -f file.tgz
 ````
 
-The "attached" style of passing the file argument also works:
+The "attached" style of passing the argument of option `-f` also works:
 
 ````sh
 tar -xzffile.tgz
