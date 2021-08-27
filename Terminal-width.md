@@ -5,15 +5,12 @@ If you have a library like [jline](https://github.com/jline/jline3) to determine
 ````java
 public static void main(String[] args) {
   int width = TerminalBuilder.terminal().getWidth();
-  ParseRequest parseRequest = ParseRequest.standardBuilder(args)
-      .withHelpRequested(args.length == 0 || "--help".equals(args[0]))
-      .build();
-  DeleteCommand command = new DeleteCommandParser().parse(parseRequest)
-    .orElseThrow(notSuccess -> {
-      int code = StandardErrorHandler.builder()
+  DeleteCommand command = new DeleteCommandParser().parse(List.of(args))
+    .orElseThrow(failure -> {
+      StandardErrorHandler.builder()
           .withTerminalWidth(width)
-          .build().handle(notSuccess);
-      System.exit(code);
+          .build().printErrorMessage(failure);
+      System.exit(1);
       return new RuntimeException();
     });
   // ...
