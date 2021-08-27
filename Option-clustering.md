@@ -16,8 +16,8 @@ The "attached" style of passing the argument of option `-f` also works:
 tar -xzffile.tgz
 ````
 
-but please note that `=` is not part of the syntax.
-The following would pass the file name `=file.tgz`, which is probably not intended.
+but please note that for short (aka unix-style) options, `=` is not part of the syntax.
+For example, the following would pass the file name `=file.tgz`, which is probably not intended.
 
 ````sh
 tar -xzf=file.tgz         # '=file.tgz'
