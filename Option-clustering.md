@@ -19,7 +19,7 @@ tar -xzffile.tgz
 ````
 
 but please note that `=` is not part of the syntax.
-The following would pass `=file.tgz` as the file name, which is probably not intended.
+The following would pass the file name `=file.tgz`, which is probably not intended.
 
 ````sh
 tar -xzf=file.tgz         # '=file.tgz'
