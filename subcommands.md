@@ -41,7 +41,3 @@ abstract class GitAddCommand {
   abstract List<String> pathspec();
 }
 ````
-
-### See also
-
-* [superCommand](https://github.com/h908714124/jbock/wiki/superCommand)
