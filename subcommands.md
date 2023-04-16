@@ -21,7 +21,7 @@ GitCommand gitCommand = result.getCommand(); // "add"
 String[] rest = result.getRest();            // ["foo"]
 ```
 
-The `rest` is a String array, so we can define a "subcommand" which is just a normal command.
+The `rest` is a String-array. We can define a "subcommand" to parse it, which is just a normal `@Command`.
 
 ```java
 @Command(
