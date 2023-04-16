@@ -1,6 +1,5 @@
 The `SuperCommand` annotation can be used to create a command/subcommand structure.
 A `@SuperCommand` parser is similar to a `@Command` parser, but it stops parsing after the last positional parameter was read.
-The remaining tokens can then be passed on to another command line parser.
 
 ```java
 @SuperCommand(
