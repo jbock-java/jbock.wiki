@@ -21,7 +21,7 @@ The generated `GitCommandParser` can be used as follows:
 ```java
 GitCommand gitCommand = new GitCommandParser().parseOrExit(new String[]{"add", "foo"});
 String command = result.command(); // "add"
-List<String> remainingTokens = result.remainingTokens();            // ["foo"]
+List<String> remainingTokens = result.remainingTokens(); // ["foo"]
 ```
 
 We can define a "subcommand" to parse the remaining tokens. The subcommand is just a regular `@Command`.
