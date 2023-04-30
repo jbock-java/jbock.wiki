@@ -1,5 +1,6 @@
 The `SuperCommand` annotation can be used to create a command/subcommand structure.
-A `@SuperCommand` parser is similar to a `@Command` parser, but it stops parsing after the last positional parameter was read.
+A `@SuperCommand` parser is similar to a `@Command` parser, but it stops parsing after the last positional parameter was read,
+and simply returns the remaining tokens: 
 
 ```java
 @SuperCommand(
@@ -9,18 +10,21 @@ interface GitCommand {
 
   @Parameter(index = 0)
   String command();
+
+  @VarargsParameter
+  List<String> remainingTokens();
 }
 ```
 
-The generated parser will return a "SuperResult", which contains both the parsed `GitCommand` and a List of the remaining tokens, after the last positional parameter was read:
+The generated `GitCommandParser` can be used as follows:
 
 ```java
-SuperResult<GitCommand> result = new GitCommandParser().parseOrExit(new String[]{"add", "foo"});
-GitCommand gitCommand = result.getCommand(); // "add"
-String[] rest = result.getRest();            // ["foo"]
+GitCommand gitCommand = new GitCommandParser().parseOrExit(new String[]{"add", "foo"});
+String command = result.command(); // "add"
+List<String> remainingTokens = result.remainingTokens();            // ["foo"]
 ```
 
-The `rest` is a String-array. We can define a "subcommand" to parse it, which is just a normal `@Command`.
+We can define a "subcommand" to parse the remaining tokens. The subcommand is just a regular `@Command`.
 
 ```java
 @Command(
