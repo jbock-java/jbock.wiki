@@ -1,4 +1,4 @@
-In order to do internationalization, you need a `Map<String, String>` containing message keys and the corresponding translations.
+In order to do i18n of your command line interface, you need a `Map<String, String>` containing message keys and the corresponding translations.
 
 If you have a `ResourceBundle`, you have to convert it to a map first:
 
