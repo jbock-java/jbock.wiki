@@ -20,7 +20,6 @@ which makes migration pretty straightforward for *repeatable* options.
 Most options however are neither repeatable (multiplicity = `0..*`) nor required (multiplicity = `1`),
 but *optional* (multiplicity = `0..1`).
 
-
 # Type change for optional fields
 
 In JCommander, every option or parameter that doesn't set the `required = true` attribute is considered *optional*.
@@ -41,19 +40,19 @@ By contrast, jbock does not inject default values, *except* when the option type
 or one of its cousins `OptionalInt`, `OptionalLong` and `OptionalDouble`.
 In particular, jbock never injects `null`.
 
-Consequentially, if the option's type is `Integer`, jbock *will* treat it as a "required option"
+Ergo, if the option's type is `Integer`, jbock *will* treat it as a "required option"
 (multiplicity = `1`).
-There isn't an attribute like JCommander's "required = false" to make it optional anyway.
+There is no attribute, like JCommander's "required = false", to make it optional anyway.
 
 In order to declare an "optional option" (multiplicity = `0..1`) in jbock, the *type* of the option must change.
-`OptionalInt` or `Optional<Integer>` will work.
+Either `OptionalInt` or `Optional<Integer>` will work.
 
 For example, the following would look like an "optional option" to jbock:
 
 ````java
 // jbock: optional option
 @Option(names = { "-v", "--verbose" }, description = "Level of verbosity")
-abstract OptionalInt verbose();
+OptionalInt verbose();
 ````
 
 but this looks like a "required option":
@@ -61,10 +60,8 @@ but this looks like a "required option":
 ````java
 // jbock: required option
 @Option(names = { "-v", "--verbose" }, description = "Level of verbosity")
-abstract Integer verbose();
+Integer verbose();
 ````
-
-
 
 <table>
 <tr>
