@@ -13,7 +13,7 @@ would be written like this:
 ````java
 // jbock: repeatable option
 @Option(names = "--host", description = "The host")
-abstract List<String> hosts();
+List<String> hosts();
 ````
 
 which makes migration pretty straightforward for *repeatable* options.
