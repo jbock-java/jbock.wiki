@@ -13,7 +13,7 @@ return type                    | Multiplicity          | Arity (if option)
 `A` (exact match)              | `1` (required)        | unary
 
 where `A` is either one of the
-[auto types](https://github.com/h908714124/jbock-docgen/blob/master/src/main/java/com/example/hello/JbockAutoTypes.java),
+[known types](https://github.com/h908714124/jbock-docgen/blob/master/src/main/java/com/example/hello/JbockAutoTypes.java),
 or, if the `converter` attribute is present, the return type of the converter.
 
 (*) only available when the `converter` attribute is absent
