@@ -1,19 +1,23 @@
-The `@Parameter` and `@Option` annotations do not have boolean attributes like
-`required` or `optional`.
-Instead, the multiplicity is determined by the return type of the annotated method.
+Converters can be preferrable to default methods, because exceptions are automatically printed in a user-friendly way.
 
-#### Multiplicity table
+Exmple converter class:
 
-return type                    | Multiplicity          | Arity (if option)
------------------------------- | --------------------- | -------------------
-`boolean`                      | `0..1` (optional)     | nullary(*)
-`Optional<A>`                  | `0..1` (optional)     | unary
-`Optional{Int,Long,Double}`    | `0..1` (optional)     | unary
-`List<A>`                      | `0..*` (repeatable)   | unary
-`A` (exact match)              | `1` (required)        | unary
+```java
+class BigIntConv extends StringConverter<BigInteger> {
 
-where `A` is either one of the
-[known types](https://github.com/h908714124/jbock-docgen/blob/master/src/main/java/com/example/hello/JbockAutoTypes.java),
-or, if the `converter` attribute is present, the return type of the converter.
+    @Override
+    protected BigInteger convert(String token) {
+        if (token.startsWith("0x")) {
+            return new BigInteger(token.substring(2), 16);
+        }
+        return new BigInteger(token);
+    }
+}
+```
 
-(*) only available when the `converter` attribute is absent
+Usage:
+
+```java
+@Parameter(index = 0, converter = BigIntConv.class)
+BigInteger number();
+```
