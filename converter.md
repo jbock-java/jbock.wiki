@@ -17,4 +17,4 @@ interface MyCommand {
 }
 ```
 
-## In the converter method, all exceptions must be caught.
+## In the converter method, any exceptions must be caught.
