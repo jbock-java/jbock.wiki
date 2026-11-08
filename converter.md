@@ -4,11 +4,17 @@ A custom converter is a static method that returns `Either<String, E>`, where `E
 @Command
 interface MyCommand {
 
-    @Parameter(converter = "parseBoolean")
-    Boolean myBool();
+    @Parameter(converter = "parseInstant")
+    Instant instant();
 
-    static Either<String, Boolean> parseBoolean(String token) {
-        return Either.right(Boolean.valueOf(token));
+    static Either<String, Instant> parseInstant(String token) {
+        try {
+            return Either.right(Instant.parse(token));
+        } catch (Exception e) {
+            return Either.left(e.getMessage());
+        }
     }
 }
 ```
+
+## In the converter method, all exceptions must be caught.
